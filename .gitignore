@@ -1,0 +1,5 @@
+# Raw builds must never be committed here: this repository is public.
+*.zip
+*.exe
+*.pck
+*.wasm
